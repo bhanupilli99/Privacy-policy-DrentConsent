@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Dental Consent App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0a66c2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0a66c2;
+            margin-top: 25px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            background: #0a66c2;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            margin-top: 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #084a91;
+        }
+
+        .top-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 5px;
+            background: #0a66c2;
+            width: 0%;
+            z-index: 100;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background: #eee;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="top-bar" id="progressBar"></div>
+
+<header>
+    <h1>Privacy Policy</h1>
+    <p>Digital Consent & Patient Education App</p>
+</header>
+
+<div class="container">
+
+    <p><strong>Last Updated:</strong> 2026</p>
+
+    <p>
+        This Privacy Policy describes how our Digital Consent and Patient Education App for Implant 
+        and Prosthodontics Procedures collects, uses, and protects patient information.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+        We collect personal and medical information necessary for dental procedures including:
+    </p>
+    <ul>
+        <li>Patient Name, Age, Contact Details</li>
+        <li>Medical History</li>
+        <li>Dental Records</li>
+        <li>Consent Forms</li>
+        <li>Procedure-related information</li>
+    </ul>
+
+    <h2>2. How We Use Information</h2>
+    <p>
+        The collected information is used to:
+    </p>
+    <ul>
+        <li>Provide accurate dental treatment guidance</li>
+        <li>Generate digital consent forms</li>
+        <li>Educate patients about procedures</li>
+        <li>Maintain medical records securely</li>
+    </ul>
+
+    <h2>3. Data Security</h2>
+    <p>
+        We implement strict security measures such as encryption, authentication, and secure storage 
+        to protect patient data from unauthorized access.
+    </p>
+
+    <h2>4. Patient Consent</h2>
+    <p>
+        By using this application, patients agree to provide accurate information and consent to 
+        the use of their data for treatment and documentation purposes.
+    </p>
+
+    <h2>5. Data Sharing</h2>
+    <p>
+        We do not sell or share patient data with third parties except:
+    </p>
+    <ul>
+        <li>With authorized dental professionals</li>
+        <li>When required by law</li>
+    </ul>
+
+    <h2>6. User Rights</h2>
+    <p>
+        Patients have the right to:
+    </p>
+    <ul>
+        <li>Access their data</li>
+        <li>Request corrections</li>
+        <li>Withdraw consent</li>
+    </ul>
+
+    <h2>7. Cookies & Tracking</h2>
+    <p>
+        Our application may use minimal cookies to improve user experience but does not track sensitive data.
+    </p>
+
+    <h2>8. Changes to Policy</h2>
+    <p>
+        We may update this Privacy Policy periodically. Users will be notified of major changes.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+        For any queries regarding this policy, contact:
+        <br><strong>Email:</strong> support@dentalapp.com
+    </p>
+
+    <button class="btn" onclick="acceptPolicy()">Accept Policy</button>
+    <button class="btn" onclick="printPolicy()">Print Policy</button>
+
+</div>
+
+<footer>
+    <p>© 2026 Dental Consent App | All Rights Reserved</p>
+</footer>
+
+<script>
+    // Scroll Progress Bar
+    window.onscroll = function () {
+        let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+        let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        let scrolled = (winScroll / height) * 100;
+        document.getElementById("progressBar").style.width = scrolled + "%";
+    };
+
+    // Accept Policy
+    function acceptPolicy() {
+        alert("You have accepted the Privacy Policy.");
+        localStorage.setItem("policyAccepted", "true");
+    }
+
+    // Print Function
+    function printPolicy() {
+        window.print();
+    }
+</script>
+
+</body>
+</html>
